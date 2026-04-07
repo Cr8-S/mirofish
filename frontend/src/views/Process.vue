@@ -481,8 +481,7 @@ const goHome = () => {
 }
 
 const goToNextStep = () => {
-  // TODO: Proceed to Environment Setup step
-  alert('Environment Setup feature is under development...')
+  router.push({ name: 'Process', params: { projectId: currentProjectId.value }, query: { step: '2' } })
 }
 
 const toggleFullScreen = () => {
